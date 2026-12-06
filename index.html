@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Janvi | Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Janvi, BCA student learning Linux, Bash, Git and APIs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top"><span class="badge">J</span> Janvi</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="status"><i></i> Learning in public</p>
+        <h1>Hi, I'm Janvi.</h1>
+        <p>I'm a BCA student who is learning Linux, shell scripting, Git and APIs. This site is my developer portfolio, and everything on it is something I built and ran myself.</p>
+        <p class="cta">
+          <a class="btn primary" href="https://github.com/janvi-afk">See my GitHub</a>
+          <a class="btn" href="mailto:janvijhakhar@gmail.com">Email me</a>
+        </p>
+      </div>
+      <div class="term" role="img" aria-label="Terminal showing a short introduction">
+        <div class="term-bar"><span></span><span></span><span></span><b>janvi@linux: ~</b></div>
+        <pre><code><span class="ln" style="--d:.3s"><span class="p">$</span> whoami</span>
+<span class="ln" style="--d:.9s">Janvi</span>
+<span class="ln" style="--d:1.5s"><span class="p">$</span> cat about.txt</span>
+<span class="ln" style="--d:2.1s">BCA student. Linux, Bash, Git, APIs.</span>
+<span class="ln" style="--d:2.4s">One small script at a time.</span>
+<span class="ln" style="--d:3s"><span class="p">$</span> ls projects/</span>
+<span class="ln" style="--d:3.6s">sysinfo.sh  backup.sh  fetch_api.sh</span>
+<span class="ln" style="--d:4.2s"><span class="p">$</span> <span class="cursor"></span></span></code></pre>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p class="lead">I'm at the start of my BCA. I like understanding how things work under the hood, so I'm learning the Linux command line first, then automating tasks with Bash, tracking my work with Git, and talking to web services through REST APIs.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article>
+          <h3>sysinfo.sh</h3>
+          <p>Prints a workstation report with CPU, memory and the busiest processes.</p>
+          <p class="tags">Bash, awk, ps</p>
+          <a href="https://github.com/janvi-afk/DeveloperPortfolio/blob/main/ShellScripts/sysinfo.sh">View code</a>
+        </article>
+        <article>
+          <h3>backup.sh</h3>
+          <p>Compresses a folder into a timestamped .tar.gz archive and logs each backup.</p>
+          <p class="tags">Bash, tar, gzip</p>
+          <a href="https://github.com/janvi-afk/DeveloperPortfolio/blob/main/ShellScripts/backup.sh">View code</a>
+        </article>
+        <article>
+          <h3>fetch_api.sh</h3>
+          <p>Calls the GitHub REST API, checks the HTTP status and filters the JSON with jq.</p>
+          <p class="tags">curl, jq, REST</p>
+          <a href="https://github.com/janvi-afk/DeveloperPortfolio/blob/main/API/fetch_api.sh">View code</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li><span>Linux command line</span><meter min="0" max="100" value="70"></meter></li>
+        <li><span>Bash scripting</span><meter min="0" max="100" value="60"></meter></li>
+        <li><span>Git and GitHub</span><meter min="0" max="100" value="65"></meter></li>
+        <li><span>REST APIs</span><meter min="0" max="100" value="55"></meter></li>
+      </ul>
+      <p class="note">The bars show where I am today. They will grow as I learn.</p>
+    </section>
+
+    <section id="roadmap">
+      <h2>Learning roadmap</h2>
+      <ol class="timeline">
+        <li><b>Semester 1</b> Linux, Bash, Git and API basics. This portfolio is the milestone.</li>
+        <li><b>Semester 2</b> Data structures, Python and databases.</li>
+        <li><b>Semesters 3 and 4</b> Docker, CI/CD with GitHub Actions and cloud basics.</li>
+        <li><b>Semester 5 and up</b> Monitoring, system design and internships.</li>
+      </ol>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="lead">Want to talk about code, projects or learning together? Write to me.</p>
+      <p class="cta">
+        <a class="btn primary" href="mailto:janvijhakhar@gmail.com">janvijhakhar@gmail.com</a>
+        <a class="btn" href="https://github.com/janvi-afk">github.com/janvi-afk</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>Janvi | Developer Portfolio | Built with HTML and CSS, hosted on GitHub Pages</footer>
+</body>
+</html>
